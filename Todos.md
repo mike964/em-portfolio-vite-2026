@@ -19,3 +19,4 @@ Favorite books / apps
 [] Add more projects - six is good 
 [] Add Android projects 
 [] Add dark mode toggle switch 
+[] Fix responsive cards 

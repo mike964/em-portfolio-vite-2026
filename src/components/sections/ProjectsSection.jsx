@@ -46,7 +46,7 @@ const ProjectsSection = () => {
 		// },
 	]
 	return (
-		<section id='projects' className='projects bg-light'>
+		<section id='projects' className='projects '>
 			<div className='container'>
 				<div className='section-title'>
 					<h2>My Projects</h2>

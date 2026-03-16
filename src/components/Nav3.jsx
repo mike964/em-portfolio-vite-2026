@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
+import DarkModeSwitch from './DarkModeSwitch'
 
-const Nav3 = () => {
+const Nav3 = ({ darkModeOn, setDarkModeOn }) => {
 	useEffect(() => {
 		var header = document.getElementById('header')
 
@@ -98,11 +99,14 @@ const Nav3 = () => {
 							Contact
 						</a>
 					</li>
-					{/* <li className='nav-li dropdown '>
+					  {/* <li className='nav-li dropdown '>
 						<a className='nav-link' href='/'>
 							<span>English</span> <i className='bi bi-chevron-down' />{' '}
 						</a>
-					</li> */}
+					</li>   */}
+					<li>  
+					 <DarkModeSwitch darkModeOn={darkModeOn} setDarkModeOn={setDarkModeOn} />
+					 </li> 
 				</ul>
 			</nav>
 		</header>
