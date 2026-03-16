@@ -18,5 +18,5 @@ Favorite books / apps
 2026 March 9 / Ramadan
 [] Add more projects - six is good 
 [] Add Android projects 
-[] Add dark mode toggle switch 
+[x] Add dark mode toggle switch 
 [] Fix responsive cards 
