@@ -1,4 +1,5 @@
-import React from 'react'
+ 
+import { strings } from '../../strings'
 
 const AboutSection = () => {
 	return (
@@ -9,7 +10,7 @@ const AboutSection = () => {
 				</div>
 				<div className=' col-md-8 mx-auto '>
 					<p className='lead fs-4' style={{ color: '#888888' }}>
-						Moslm Kemal is a self-taught web developer. He started coding in
+						{strings.full_name} is a self-taught developer. He started coding in
 						2018. Once he learned JavaScript He fell in love with Coding. He's
 						been coding almost every day since then. So far he has built many
 						projects for practice. You can see a few of them here.

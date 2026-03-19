@@ -3,7 +3,7 @@
 const strings = {
     home: 'Home',
     about: 'About', 
-    full_name: 'Moslm Shlakah',
+    full_name: 'Joe Salah',
     email: 'moslm9647@gmail.com'  ,
     phone: '+966 55 555 5555',
     address: 'Riyadh, Saudi Arabia',

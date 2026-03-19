@@ -11,7 +11,7 @@ const DarkModeSwitch = ({ darkModeOn, setDarkModeOn }) => {
     >
       <label className='form-check-label' for='switchCheckDefault'>
        
-        {darkModeOn ? 'Dark Mode' : 'Light Mode'}
+        {/* {darkModeOn ? 'Dark Mode' : 'Light Mode'} */}
          <i className={ darkModeOn ? 'bi bi-moon-stars-fill mx-1' : 'bi bi-sun-fill mx-1'  }></i>
       </label>
       <input
